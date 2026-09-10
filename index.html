@@ -163,17 +163,20 @@
         </div>
 
         <div class="project-card">
-          <h3>Agente de Análisis — Encuesta Continua de Hogares</h3>
+          <h3>Agente de Análisis — Encuesta Continua de Hogares (INE Uruguay)</h3>
           <p>
-            Agente de IA (Claude Code) que genera informes estadísticos completos con los
-            microdatos de cualquier año de la ECH del INE Uruguay, sin necesidad de programar:
-            un catálogo de 42 métricas en siete temas (brecha digital, hogares, territorio,
-            vivienda, seguridad alimentaria, empleo y victimización), con comparación entre
-            años. Guía paso a paso a un usuario sin conocimientos técnicos, aplica los
-            ponderadores oficiales y reglas de rigor estadístico (falacia ecológica, sesgos
-            de selección, terminología engañosa), respalda cada indicador con bibliografía
-            y publica el informe final en HTML y PDF, verificado por una suite de más de
-            300 tests.
+            Agente de IA (Claude Code) que genera informes estadísticos con los microdatos de
+            cualquier año de la Encuesta Continua de Hogares del INE Uruguay, sin necesidad de
+            programar. Un catálogo de 42 métricas en siete temas (brecha digital, hogares,
+            territorio, vivienda, seguridad alimentaria, empleo y victimización), con
+            comparación entre años y la posibilidad de pedir una métrica o un cruce propio,
+            que el agente evalúa y construye con las mismas reglas del proyecto. Guía paso a
+            paso a un usuario sin conocimientos técnicos mediante formularios en el navegador,
+            aplica los ponderadores oficiales y las reglas de rigor estadístico (falacia
+            ecológica, celdas chicas, terminología engañosa), respalda cada gráfica con su
+            bibliografía y arma el resumen final con las cifras calculadas, sin que el modelo
+            redacte números. El informe (notebook, HTML y PDF) se ejecuta una sola vez y pasa
+            por verificaciones automáticas antes de entregarse; más de 380 tests.
           </p>
           <div class="tags">
             <span>Python</span>
@@ -192,20 +195,20 @@
         <div class="project-card">
           <h3>Agente de Políticas Sociales de Infancia — Uruguay</h3>
           <p>
-            Proyecto hermano del agente de la ECH, aplicado a un problema más difícil:
-            analizar las políticas sociales de infancia en Uruguay a partir de registros
-            administrativos e informes oficiales (SIPIAV, INAU, CONAPEES, ENSANNA), donde
-            la pregunta "¿qué mide realmente este número?" define el análisis — su regla
-            central: casos atendidos no es prevalencia. Incluye 36 métricas confirmadas
-            contra los archivos reales en cinco temas, cinco proyecciones con protocolo
-            de backtest (una ya validada contra el dato real), cuatro cruces entre
-            fuentes con la ECH y un informe con cada cifra respaldada por su fuente y su
-            bibliografía impresa. El usuario elige qué métricas incluye cada edición
-            mediante un flujo guiado por formularios — e incluso puede pedir métricas
-            nuevas, que el agente evalúa y calcula con las reglas de rigor del proyecto —
-            y el resumen y las conclusiones se arman por métrica: el informe solo afirma
-            lo que muestra. Guardianes automáticos de calidad, verificado por una suite
-            de más de 150 tests.
+            Agente de IA (Claude Code) que analiza las políticas sociales de infancia en
+            Uruguay a partir de registros administrativos, informes oficiales y encuestas
+            (SIPIAV, INAU, CONAPEES, CETI, UNICEF, ENSANNA, ENDIS), donde la pregunta
+            "¿qué mide realmente este número?" define el análisis — su regla central: casos
+            atendidos no es prevalencia. Incluye 37 métricas confirmadas contra los archivos
+            reales en seis temas, cinco proyecciones con protocolo de backtest (una ya
+            validada contra el dato real), cuatro cruces entre fuentes con la Encuesta
+            Continua de Hogares y un informe con cada cifra respaldada por su fuente. El
+            usuario elige qué métricas incluye cada edición mediante un flujo guiado por
+            formularios, puede cargar sus propias fuentes y pedir métricas nuevas, que el
+            agente evalúa y calcula con las reglas de rigor del proyecto; el resumen y las
+            conclusiones se arman por métrica, así el informe solo afirma lo que muestra.
+            Guardianes automáticos de calidad y vigilancia mensual de las fuentes pendientes;
+            más de 230 tests.
           </p>
           <div class="tags">
             <span>Python</span>
