@@ -423,6 +423,11 @@ footer {
   text-align: center;
 }
 
+.mail {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .footer-note {
   margin-top: 32px;
   color: var(--text-muted);
