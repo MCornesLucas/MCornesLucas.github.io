@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marcelo Cornes — Business Intelligence &amp; Data Science</title>
+<meta name="description" content="Professional portfolio of Marcelo Cornes — Business Intelligence, Data Science and data solutions development." />
+<link rel="canonical" href="https://mcorneslucas.github.io/en/" />
+<link rel="alternate" hreflang="es" href="https://mcorneslucas.github.io/" />
+<link rel="alternate" hreflang="en" href="https://mcorneslucas.github.io/en/" />
+<link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="container">
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="lang">
+      <a href="../" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
+      <span aria-current="true">EN</span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Marcelo Cornes</h1>
+    <p class="role">Business Intelligence &amp; Data Science Professional</p>
+    <p class="bio">
+      Master's in Business Intelligence, postgraduate degree in Big Data &amp; Data Science and
+      bachelor's degree in Informatics, with extensive experience building dashboards, ETL
+      processes and machine learning solutions for clients in Latin America, the United States
+      and the United Kingdom.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/lic-marcelo-cornes-lucas" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-secondary" href="https://github.com/MCornesLucas" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-secondary" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2>Public and academic projects</h2>
+      <article class="project-card featured">
+        <a class="shot" href="https://app.powerbi.com/view?r=eyJrIjoiMmQwMjFkYmYtNWRiZi00MDVhLTk3NWYtZjg4Y2JkMjE2MjlmIiwidCI6IjA1ZGU0MTBjLWYxM2EtNGJhYi05YWNhLWQ3NDc3ZDE2MDA1YiIsImMiOjR9" target="_blank" rel="noopener">
+          <img src="../img/maderanorte.webp" width="1266" height="744" alt="Production and yield page of the MaderaNorte Power BI report (in Spanish)" />
+        </a>
+        <h3>MaderaNorte — Sawmill analytics on Microsoft Fabric</h3>
+        <p>End-to-end proof of concept with fictitious data: from plant files to a 10-page Power BI report
+          (9 in the public version, which leaves out the live page), with 32 tables and 126 DAX measures.
+          Medallion architecture across four lakehouses, machine learning models for yield and drying, and
+          simulated plant sensors in real time with Eventstream and Eventhouse. Separate DEV and PROD
+          environments. The report itself is in Spanish.</p>
+        <div class="automations">
+          <h4>What is automated</h4>
+          <p>What gets automated, with which tool, and how it connects to the dashboard.</p>
+          <div class="auto-grid">
+            <div class="auto-item">
+              <h5>Full daily process</h5>
+              <p class="auto-tool">Fabric pipeline + PySpark notebooks</p>
+              <p>A single run loads the data, runs the models and the AI steps, and refreshes the Power BI model.</p>
+            </div>
+            <div class="auto-item">
+              <h5>Failure notice</h5>
+              <p class="auto-tool">Outlook in the pipeline</p>
+              <p>An email is sent. Runs and errors are shown on the Data quality page.</p>
+            </div>
+            <div class="auto-item">
+              <h5>Plant alerts</h5>
+              <p class="auto-tool">Activator + Teams</p>
+              <p>A message goes out if a kiln cools down or a line stops. It uses the same sensors as the Live page.</p>
+            </div>
+            <div class="auto-item">
+              <h5>Alerts and claims</h5>
+              <p class="auto-tool">Fabric AI Functions</p>
+              <p>AI writes alerts and classifies claims, shown on the AI page. Replies to customers are drafts for a person to review.</p>
+            </div>
+            <div class="auto-item">
+              <h5>Data checks</h5>
+              <p class="auto-tool">Control notebook + AI</p>
+              <p>When a check fails, AI writes a diagnosis that appears on the Data quality page.</p>
+            </div>
+            <div class="auto-item">
+              <h5>Validation of every change</h5>
+              <p class="auto-tool">Azure DevOps</p>
+              <p>Business rule tests and Best Practice Analyzer on the Power BI model run before a change is accepted.</p>
+            </div>
+          </div>
+        </div>
+        <div class="tags">
+          <span>Microsoft Fabric</span>
+          <span>Power BI</span>
+          <span>DAX</span>
+          <span>PySpark</span>
+          <span>Real-Time Intelligence</span>
+          <span>Activator</span>
+          <span>Azure DevOps</span>
+          <span>Claude</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://app.powerbi.com/view?r=eyJrIjoiMmQwMjFkYmYtNWRiZi00MDVhLTk3NWYtZjg4Y2JkMjE2MjlmIiwidCI6IjA1ZGU0MTBjLWYxM2EtNGJhYi05YWNhLWQ3NDc3ZDE2MDA1YiIsImMiOjR9" target="_blank" rel="noopener">View report (Spanish)</a>
+          <a class="btn btn-secondary" href="https://github.com/MCornesLucas/maderanorte/blob/main/README.en.md" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </article>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <h3>Chat Assistant — OpenAI API</h3>
+          <p>Python console application that integrates the OpenAI API, with conversation history,
+            streaming responses and command-line configuration. Packaged as an installable Python
+            package (<code>src</code> layout) with unit tests, and also compiled as a standalone
+            Windows executable.</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>OpenAI API</span>
+            <span>pytest</span>
+            <span>PyInstaller</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/MCornesLucas/open_ai_chat_assistant" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Analysis Agent — Continuous Household Survey (INE Uruguay)</h3>
+          <p>AI agent (Claude Code) that produces statistical reports from the microdata of any year of
+            Uruguay's Continuous Household Survey, with no programming needed. It offers a catalogue
+            of 42 metrics across seven topics (digital divide, households, territory, housing, food
+            security, employment and victimization), with year-to-year comparison and the option to
+            request a custom metric or cross-tabulation, which the agent assesses and builds under the
+            same project rules. It guides non-technical users step by step through browser forms,
+            applies the official survey weights and rules of statistical rigor (ecological fallacy,
+            small cells, misleading terminology), backs every chart with its bibliography, and builds
+            the final summary from the calculated figures, so the model never writes numbers itself.
+            The report (notebook, HTML and PDF) runs only once and goes through automatic checks before
+            delivery; more than 380 tests.</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Claude Code</span>
+            <span>AI agents</span>
+            <span>pandas</span>
+            <span>pytest</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/MCornesLucas/agente-encuesta-hogares" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Child Social Policy Agent — Uruguay</h3>
+          <p>AI agent (Claude Code) that analyzes child social policy in Uruguay from administrative
+            records, official reports and surveys (SIPIAV, INAU, CONAPEES, CETI, UNICEF, ENSANNA,
+            ENDIS), where the question "what does this number really measure?" drives the analysis.
+            Its central rule: cases served are not prevalence. It includes 37 metrics confirmed against
+            the actual files across six topics, five projections with their own rigor protocol, four
+            cross-source analyses with the Continuous Household Survey, and a report where every figure
+            is backed by its source. Users choose which metrics each edition includes through a guided
+            form flow, and can load their own sources and request new metrics, which the agent assesses
+            and calculates under the project's rigor rules. The summary and conclusions are built metric
+            by metric, so the report only states what it shows. Automatic quality guards and monthly
+            monitoring of pending sources; more than 230 tests.</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Claude Code</span>
+            <span>AI agents</span>
+            <span>pandas</span>
+            <span>pytest</span>
+          </div>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/MCornesLucas/agente-politicas-sociales" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Technical skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>BI &amp; Analytics</h3>
+          <p>Power BI (DAX) · Microsoft Fabric · Qlik Sense · Looker · Pentaho ETL</p>
+        </div>
+        <div class="skill-card">
+          <h3>Data Science &amp; Programming</h3>
+          <p>Python (Machine Learning)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Databases</h3>
+          <p>SQL Server · MySQL · PostgreSQL</p>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud &amp; Automation</h3>
+          <p>Google Cloud (BigQuery, Vertex AI) · Power Automate · Azure DevOps</p>
+        </div>
+        <div class="skill-card">
+          <h3>Project management</h3>
+          <p>Jira · Rally Software · Azure DevOps (ADO) · Scrum</p>
+        </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <p>Spanish (native) · English (advanced) · Portuguese (advanced)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="container">
+      <h2>Work experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Senior Analyst — Power BI / Power Automate Developer</h3>
+            <span class="timeline-date">Nov 2023 — Oct 2026</span>
+          </div>
+          <p class="timeline-company">Tata Consultancy Services · Montevideo, Uruguay</p>
+          <p>Design and development of dashboards and RPA processes, integrating SQL Server, Power BI and
+             Power Automate with sources such as SharePoint, Azure DevOps, Excel and CSV. Dashboards for
+             PwC on generative AI adoption in the United States.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Sr. Business Intelligence Developer</h3>
+            <span class="timeline-date">Apr 2021 — Sep 2023</span>
+          </div>
+          <p class="timeline-company">SABRE · Montevideo, Uruguay</p>
+          <p>Dashboards and ETL processes with SQL Server and Qlik Sense. Development of a machine learning
+             solution for fraud detection using Python, Qlik Sense and GCP (BigQuery &amp; Vertex AI).</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Business Intelligence Analyst</h3>
+            <span class="timeline-date">Aug 2020 — Apr 2021</span>
+          </div>
+          <p class="timeline-company">Practia Global · Montevideo, Uruguay</p>
+          <p>Dashboards and ETL processes for the meat and forestry industries with SSIS, SSAS, Power BI and
+             SQL Server. Functional requirements analysis for the financial market.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Application Specialist Sr. Consultant</h3>
+            <span class="timeline-date">Dec 2016 — Nov 2019</span>
+          </div>
+          <p class="timeline-company">The Hackett Group · Montevideo, Uruguay</p>
+          <p>Design of more than 40 KPI reports for Finance, HR and Marketing at AstraZeneca (United Kingdom)
+             using OBIEE, BI Publisher and Smart View. Scrum with remote teams in Argentina, Brazil, Mexico,
+             the US, India and the UK. On-site work in Manchester, England.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Process Reengineering Supervisor</h3>
+            <span class="timeline-date">Mar 2005 — Dec 2016</span>
+          </div>
+          <p class="timeline-company">RCI Latinoamérica S.A. · Montevideo, Uruguay</p>
+          <p>Management of continuous improvement projects for Finance, HR and Operations across the LATAM
+             region. Real-time BI solutions and a machine learning recommendation system for a hotel chain.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section alt">
+    <div class="container">
+      <h2>Education</h2>
+      <ul class="education-list">
+        <li><strong>Postgraduate degree in Big Data &amp; Data Science</strong> — Universidad de Montevideo (2024)</li>
+        <li><strong>Data Science &amp; Big Data</strong> — MIT Program (2022)</li>
+        <li><strong>Master's in Business Intelligence</strong> — OBS Business School &amp; Universidad de Barcelona (2022)</li>
+        <li><strong>Bachelor's degree in Informatics</strong> — Universidad de la Empresa (2015)</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Interested in talking about a project or an opportunity? Contact me on LinkedIn.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/lic-marcelo-cornes-lucas" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-secondary" href="https://github.com/MCornesLucas" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="footer-note">Uruguay · &copy; <span id="year"></span> Marcelo Cornes</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -49,10 +49,71 @@ body {
   padding: 0 24px;
 }
 
+/* Top navigation */
+
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.topnav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+.topnav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.topnav a:hover {
+  color: var(--accent);
+}
+
+.lang {
+  display: flex;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lang a,
+.lang span {
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.lang span {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+section[id],
+footer[id] {
+  scroll-margin-top: 48px;
+}
+
 /* Hero */
 
 .hero {
-  padding: 96px 0 72px;
+  padding: 48px 0 40px;
   text-align: center;
 }
 
@@ -81,7 +142,7 @@ body {
 
 .bio {
   max-width: 640px;
-  margin: 0 auto 32px;
+  margin: 0 auto 24px;
   color: var(--text-muted);
   font-size: 1.02rem;
 }
@@ -299,6 +360,61 @@ body {
   border-radius: 999px;
   font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+.section.projects {
+  padding-top: 32px;
+}
+
+/* Featured project */
+
+.project-card.featured {
+  margin-bottom: 20px;
+}
+
+.shot {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.automations h4 {
+  margin: 8px 0 4px;
+  font-size: 1.05rem;
+}
+
+.auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.auto-item {
+  border-top: 2px solid var(--accent);
+  padding-top: 10px;
+}
+
+.auto-item h5 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.project-card .auto-item p {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+}
+
+.project-card .auto-item .auto-tool {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 /* Footer */
